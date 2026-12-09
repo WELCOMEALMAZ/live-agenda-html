@@ -1,24 +1,24 @@
-EKRANDA: logo, konferensiýanyň ady, ýeri, sagat we DIŇE BIR GÜNÜŇ ähli çäreleri (wagty, ady, zaly).
-1) Ilki tablisa (her sahypada 6 çäre), 2) soň her wagt üçin aýratyn sahypa.
-Geçen we häzir geçýän çäreler = ÝAŞYL gradient, entek geçmedikler = GÖK gradient. Häzirki çäre: NOW.
-Gün gelmänkä (synag üçin) birinji çäre geçen ýaly ýaşyl görkezilýär; şol gün gelende hemmesi hakyky sagada görä bolýar.
+TESC 2026 · TechONE Ashgabat 2026 — LED ekran (8 m x 4.5 m, 16:9)
 
-GÜNI ÇALYŞMAK (Day 1 -> Day 2):
-- index.html faýlyny Notepad bilen açyň, "const SHOW_DAY = '2026-12-14';" setirini tapyň
-  we '2026-12-15' diýip üýtgediň, ýatda saklaň.
-- Ýa-da faýly şeýle açyň: index.html?day=2   (Day 1 üçin: index.html?day=1)
+FAÝLLAR
+- index.html  — sahypanyň özi (üýtgetmek gerek däl)
+- agenda.js   — ÄHLI MAGLUMAT: haýsy gün, ýokarky ýazgy, çäreler (wagt, ady, ýeri), sekuntlar
+- assets/logo.png  — logo (şol at bilen çalşyp bolýar)
+- assets/wave.webp — aşaky tolkun
 
-ULANYSH / HOW TO RUN
-- index.html faylyny Chrome-da açyň, soň F düwmesine basyň (doly ekran). Internet gerek däl.
-- Sagat: kompýuteriň sagadyna görä Aşgabat wagty (UTC+5) bilen işleýär.
-- Synag üçin: index.html?t=2026-12-14T10:20  (şol wagtdaky ýaly görkezýär, reňkleri barlamak üçin)
-- 1.9 m çyzygyny görmek üçin: index.html?guide=1
-- Sag ok (→) ýa-da Space: indiki sahna.
+MAGLUMATY ÜÝTGETMEK
+1) agenda.js faýlyny Notepad ýa-da VS Code bilen açyň.
+2) Üýtgediň (düzgünler faýlyň başynda ýazylan), ýatda saklaň.
+3) index.html-i täzeden açyň ýa-da F5 basyň.
+- Day 2-ä geçmek: agenda.js-de  showDay: 1,  ->  showDay: 2,
+- Ýalňyşlyk goýberilse (dyrnak/otur), ekranda duýduryş çykar — şol setiri barlaň.
 
-LOGOLARY ÇALYŞMAK
-- assets/logo.png — TESC 2026 | TechONE umumy logosy (gök fon üçin ak ýazgyly, fony aç-açyk PNG). Çalyşmak üçin şol at bilen täze faýl goýuň.
-- assets/wave.webp — aşaky 1.9 m bölegiň tolkuny (tesc-turkmenistan.com saýtyndaky tolkunnn.webp, gök fona uýgunlaşdyrylan).
+ULANYŞ
+- index.html-i Chrome-da açyň, F = doly ekran. Internet gerek däl.
+- Synag: index.html?t=2026-12-14T15:50  (şol wagtdaky ýaly görkezýär)
+- Günü wagtlaýyn saýlamak: index.html?day=2
+- 1.9 m çyzygy: index.html?guide=1
+- Sag ok (→) ýa-da Space: indiki sahypa.
 
-REŇKLER / AGENDA
-- Reňkler: index.html içinde :root { --green, --teal, --cyan ... }
-- Agenda: index.html içinde "AGENDA DATA" bölümi (VENUES we DAYS).
+REŇKLER: geçen we häzirki çäreler = ýaşyl, entek geçmedikler = gök, häzirki = NOW.
+GitHub Pages-de-de işleýär (agenda.js-i GitHub-da üýtgedip, Commit etseňiz, 1–2 minutdan täzelenýär).
